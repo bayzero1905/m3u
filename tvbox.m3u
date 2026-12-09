@@ -54,9 +54,6 @@ https://video.twimg.com/amplify_video/2109649055093530624/pl/gfezFrIkzV-CDSon.m3
 https://www.hdfilmizle.best/ajax/master/?id=11374&lang=tr&e=.m3u8
 
 # ■■■■■■■■■■■■■■■■■■■■■■■■ ➤ _TV DİZİLERİ_
-#EXTINF:0 tvg-logo="https://www.trdiziizle.tv/wp-content/uploads/2026/09/gunesindogduguyerafis.jpg" group-title="TV DİZİLERİ",Güneşin Doğduğu Yer 11.Bölüm
-https://video.twimg.com/amplify_video/2128597783154130944/pl/VTp_DXE_JRW8CFFG.m3u8?tag=29
-
 #EXTINF:0 tvg-logo="https://www.trdiziizle.tv/wp-content/uploads/2026/09/haysiyetafis.jpg" group-title="TV DİZİLERİ",Haysiyet 12.Bölüm
 https://video.twimg.com/amplify_video/2128595682743250944/pl/MYlM9oQgGnD27Yd5.m3u8?tag=29
 
@@ -137,6 +134,9 @@ https://video.twimg.com/amplify_video/2125329873891688448/pl/AoE909r0cqYHA49r.m3
 
 #EXTINF:0 tvg-logo="https://www.trdiziizle.tv/wp-content/uploads/2026/09/anneyarisiafis.jpg" group-title="TV DİZİLERİ",Anne Yarısı 10.Bölüm
 https://video.twimg.com/amplify_video/2127868171277176832/pl/yxqXanRQRLhsUxrt.m3u8?tag=29
+
+#EXTINF:0 tvg-logo="https://www.trdiziizle.tv/wp-content/uploads/2026/09/anneyarisiafis.jpg" group-title="TV DİZİLERİ",Anne Yarısı 11.Bölüm
+https://video.twimg.com/amplify_video/2130397379232722944/pl/z9ItqASsToofrnCh.m3u8?tag=29
 
 # ■■■■■■■■■■■■■■■■■■■■■■■■ ➤ _MAÇ YAYINLARI_
 #EXTINF:0 tvg-logo="https://raw.githubusercontent.com/bayzero1905/msiptv/refs/heads/main/logolar/atv.png" group-title="MAÇ YAYINLARI",ATV
