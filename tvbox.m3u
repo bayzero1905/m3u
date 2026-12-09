@@ -139,6 +139,14 @@ https://video.twimg.com/amplify_video/2127868171277176832/pl/yxqXanRQRLhsUxrt.m3
 https://video.twimg.com/amplify_video/2130397379232722944/pl/z9ItqASsToofrnCh.m3u8?tag=29
 
 # ■■■■■■■■■■■■■■■■■■■■■■■■ ➤ _MAÇ YAYINLARI_
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/bayzero1905/msiptv/refs/heads/main/logolar/tabiispor.png" group-title="Mac",Tabii Spor
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5)
+https://kl9mr2vxw7nq5py1sh4tj3gb6.medya.trt.com.tr/master_720p.m3u8
+
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/bayzero1905/msiptv/refs/heads/main/logolar/tabiispor.png" group-title="Mac",Tabii Spor 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5)
+https://pz4qt7nw1mr9sh2vl5xk8jg3y.medya.trt.com.tr/master_720p.m3u8
+
 #EXTINF:0 tvg-logo="https://raw.githubusercontent.com/bayzero1905/msiptv/refs/heads/main/logolar/atv.png" group-title="MAÇ YAYINLARI",ATV
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
 
