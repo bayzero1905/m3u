@@ -1,30 +1,5 @@
 #EXTM3U
 
-# ■■■■■■■■■■■■■■■■■■■■■■■■ ➤ _Sonra Gözler Görür_
-#EXTINF:0 tvg-logo="https://www.ddizi.tel/diziresimleri/sonragozlergorurkapakmin.jpg" group-title="Sonra Gözler Görür",1.Bölüm
-https://video.twimg.com/amplify_video/2133700931745165312/pl/jNkZjmUWGMMdO06d.m3u8?tag=29
-
-#EXTINF:0 tvg-logo="https://www.ddizi.tel/diziresimleri/sonragozlergorurkapakmin.jpg" group-title="Sonra Gözler Görür",2.Bölüm
-https://video.twimg.com/amplify_video/2133700964251062272/pl/5He9hSTZ7S-O1poZ.m3u8?tag=29
-
-#EXTINF:0 tvg-logo="https://www.ddizi.tel/diziresimleri/sonragozlergorurkapakmin.jpg" group-title="Sonra Gözler Görür",3.Bölüm
-https://video.twimg.com/amplify_video/2133700994802282496/pl/ucD4bvDKRfANEg3c.m3u8?tag=29
-
-#EXTINF:0 tvg-logo="https://www.ddizi.tel/diziresimleri/sonragozlergorurkapakmin.jpg" group-title="Sonra Gözler Görür",4.Bölüm
-https://video.twimg.com/amplify_video/2133701039454887936/pl/4r6gv-QwT5byhLxK.m3u8?tag=29
-
-#EXTINF:0 tvg-logo="https://www.ddizi.tel/diziresimleri/sonragozlergorurkapakmin.jpg" group-title="Sonra Gözler Görür",5.Bölüm
-https://video.twimg.com/amplify_video/2133701072166227968/pl/DVvIGQbwZGPH9nIj.m3u8?tag=29
-
-#EXTINF:0 tvg-logo="https://www.ddizi.tel/diziresimleri/sonragozlergorurkapakmin.jpg" group-title="Sonra Gözler Görür",6.Bölüm
-https://video.twimg.com/amplify_video/2133701124024610816/pl/m9_FJxyMxga04W5e.m3u8?tag=29
-
-#EXTINF:0 tvg-logo="https://www.ddizi.tel/diziresimleri/sonragozlergorurkapakmin.jpg" group-title="Sonra Gözler Görür",7.Bölüm
-https://video.twimg.com/amplify_video/2133701153242198016/pl/rI_RWLfoT_a9Oyd_.m3u8?tag=29
-
-#EXTINF:0 tvg-logo="https://www.ddizi.tel/diziresimleri/sonragozlergorurkapakmin.jpg" group-title="Sonra Gözler Görür",8.Bölüm
-https://video.twimg.com/amplify_video/2133701183235661824/pl/8I3M99zjdyAZv5-z.m3u8?tag=29
-
 # ■■■■■■■■■■■■■■■■■■■■■■■■ ➤ _PRENS 2_
 #EXTINF:0 tvg-logo="https://dizipal3010.com/wp-content/uploads/2025/10/oDtYdl5i8rRLmB9xAU6VOwHKjMQ.jpg" group-title="Prens 2",1.Bölüm
 https://video.twimg.com/amplify_video/2109632350850072576/pl/q-LHYAzlQ0rznl_h.m3u8?tag=29
@@ -35,7 +10,11 @@ https://video.twimg.com/amplify_video/2109632408018436096/pl/1cjEQzYDAGJs-R_l.m3
 #EXTINF:0 tvg-logo="https://dizipal3010.com/wp-content/uploads/2025/10/oDtYdl5i8rRLmB9xAU6VOwHKjMQ.jpg" group-title="Prens 2",3.Bölüm
 https://video.twimg.com/amplify_video/2109637747820417024/pl/A7g6TBO2D8xaJkqu.m3u8?tag=29
 
-#EXTINF:0 tvg-logo="https://dizipal3010.com/wp-content/uploads/2025/SRTh0zXfeVrc.m3u8?tag=29
+#EXTINF:0 tvg-logo="https://dizipal3010.com/wp-content/uploads/2025/10/oDtYdl5i8rRLmB9xAU6VOwHKjMQ.jpg" group-title="Prens 2",4.Bölüm
+https://video.twimg.com/amplify_video/2109637765449101312/pl/yGzMWuDRpi9j9-_e.m3u8?tag=29
+
+#EXTINF:0 tvg-logo="https://dizipal3010.com/wp-content/uploads/2025/10/oDtYdl5i8rRLmB9xAU6VOwHKjMQ.jpg" group-title="Prens 2",5.Bölüm
+https://video.twimg.com/amplify_video/2109643477361332224/pl/zi2gSRTh0zXfeVrc.m3u8?tag=29
 
 #EXTINF:0 tvg-logo="https://dizipal3010.com/wp-content/uploads/2025/10/oDtYdl5i8rRLmB9xAU6VOwHKjMQ.jpg" group-title="Prens 2",6.Bölüm
 https://video.twimg.com/amplify_video/2109643506700492800/pl/NngPs6g6pF9xG_pk.m3u8?tag=29
@@ -75,17 +54,17 @@ https://video.twimg.com/amplify_video/2109649055093530624/pl/gfezFrIkzV-CDSon.m3
 https://www.hdfilmizle.best/ajax/master/?id=11374&lang=tr&e=.m3u8
 
 # ■■■■■■■■■■■■■■■■■■■■■■■■ ➤ _TV DİZİLERİ_
-#EXTINF:0 tvg-logo="https://www.trdiziizle.tv/wp-content/uploads/2026/12/karakuyuafis.jpg" group-title="TV DİZİLERİ",Karakuyu 1.Bölüm
-https://video.twimg.com/amplify_video/2133647030828347393/pl/HkCtHz_NMRwF8eNj.m3u8?tag=29
-
-#EXTINF:0 tvg-logo="https://www.trdiziizle.tv/wp-content/uploads/2026/09/gunesindogduguyerafis.jpg" group-title="TV DİZİLERİ",GünDoğ Yer 12.Bölüm
+#EXTINF:0 tvg-logo="https://www.trdiziizle.tv/wp-content/uploads/2026/09/gunesindogduguyerafis.jpg" group-title="TV DİZİLERİ",Güneşin Doğduğu Yer 12.Bölüm
 https://video.twimg.com/amplify_video/2131135844635299840/pl/J3oGm-x-RzOb4z0f.m3u8?tag=29
 
-#EXTINF:0 tvg-logo="https://www.trdiziizle.tv/wp-content/uploads/2026/09/gunesindogduguyerafis.jpg" group-title="TV DİZİLERİ",GünDoğ Yer 13.Bölüm
-https://video.twimg.com/amplify_video/2133670078985986048/pl/eOn59gUZAZssYpoM.m3u8?tag=29
+#EXTINF:0 tvg-logo="https://www.trdiziizle.tv/wp-content/uploads/2026/12/susuzyazafis.jpg" group-title="TV DİZİLERİ",Susuz Yaz 2.Bölüm
+https://video.twimg.com/amplify_video/2130403268769492993/pl/254L-W6qGxlf6mrE.m3u8?tag=29
 
-#EXTINF:0 tvg-logo="https://www.trdiziizle.tv/wp-content/uploads/2026/12/susuzyazafis.jpg" group-title="TV DİZİLERİ",Susuz Yaz 3.Bölüm
-https://video.twimg.com/amplify_video/2132945355113164800/pl/ydGmnsVJVseEX4tY.m3u8?tag=29
+#EXTINF:0 tvg-logo="https://www.trdiziizle.tv/wp-content/uploads/2026/09/haysiyetafis.jpg" group-title="TV DİZİLERİ",Haysiyet 12.Bölüm
+https://video.twimg.com/amplify_video/2128595682743250944/pl/MYlM9oQgGnD27Yd5.m3u8?tag=29
+
+#EXTINF:0 tvg-logo="https://www.trdiziizle.tv/wp-content/uploads/2026/09/haysiyetafis.jpg" group-title="TV DİZİLERİ",Haysiyet 13.Bölüm Final
+https://video.twimg.com/amplify_video/2131133479731556352/pl/PMAXjKjMzRSatuk-.m3u8?tag=29
 
 #EXTINF:0 tvg-logo="https://www.trdiziizle.tv/wp-content/uploads/2026/09/baskalarinhayatiafis.jpg" group-title="TV DİZİLERİ",Başkalarının Hayatı 2.Bölüm
 https://video.twimg.com/amplify_video/2106492411551625217/pl/f-iph65Zk8dWmyZ4.m3u8?tag=29
@@ -150,9 +129,6 @@ https://video.twimg.com/amplify_video/2129681287032066048/pl/FWzPnF_i_pNPfftm.m3
 #EXTINF:0 tvg-logo="https://www.trdiziizle.tv/wp-content/uploads/2026/09/omurustaafis.jpg" group-title="TV DİZİLERİ",Ömür Usta 12.Bölüm
 https://video.twimg.com/amplify_video/2132218326717710336/pl/HIgQ5ZJozbV5RCLE.m3u8?tag=29
 
-#EXTINF:0 tvg-logo="https://www.trdiziizle.tv/wp-content/uploads/2026/09/omurustaafis.jpg" group-title="TV DİZİLERİ",Ömür Usta 13.Bölüm
-https://video.twimg.com/amplify_video/2134752602726211584/pl/qdZMYfRoOQqD-eKo.m3u8?tag=29
-
 #EXTINF:0 tvg-logo="https://www.trdiziizle.tv/wp-content/uploads/2026/09/anneyarisiafis.jpg" group-title="TV DİZİLERİ",Anne Yarısı 4.Bölüm
 https://video.twimg.com/amplify_video/2110108513238192128/pl/eA-vGxsCgLlah_o3.m3u8?tag=29
 
@@ -176,10 +152,6 @@ https://video.twimg.com/amplify_video/2127868171277176832/pl/yxqXanRQRLhsUxrt.m3
 
 #EXTINF:0 tvg-logo="https://www.trdiziizle.tv/wp-content/uploads/2026/09/anneyarisiafis.jpg" group-title="TV DİZİLERİ",Anne Yarısı 11.Bölüm
 https://video.twimg.com/amplify_video/2130397379232722944/pl/z9ItqASsToofrnCh.m3u8?tag=29
-
-#EXTINF:0 tvg-logo="https://www.trdiziizle.tv/wp-content/uploads/2026/09/anneyarisiafis.jpg" group-title="TV DİZİLERİ",Anne Yarısı 12.Bölüm
-https://video.twimg.com/amplify_video/2132940520196329472/pl/mfMCqACpREz3jVmX.m3u8?tag=29
-
 
 # ■■■■■■■■■■■■■■■■■■■■■■■■ ➤ _MAÇ YAYINLARI_
 #EXTINF:0 tvg-logo="https://raw.githubusercontent.com/bayzero1905/msiptv/refs/heads/main/logolar/tabiispor.png" group-title="Mac",Tabii Spor
