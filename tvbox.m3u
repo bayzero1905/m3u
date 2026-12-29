@@ -49,6 +49,9 @@ https://www.hdfilmizle.best/ajax/master/?id=29087&lang=tr&e=.m3u8&mr=0&_=1797964
 https://www.hdfilmizle.best/ajax/master/?id=11374&lang=tr&e=.m3u8
 
 # ■■■■■■■■■■■■■■■■■■■■■■■■ ➤ _TV DİZİLERİ_
+#EXTINF:0 tvg-logo="https://www.trdiziizle.tv/wp-content/uploads/2026/12/susuzyazafis.jpg" group-title="TV DİZİLERİ",Susuz Yaz 5.Bölüm
+https://video.twimg.com/amplify_video/2138015018419392512/pl/LpXP2NM94hndJAPf.m3u8?tag=29
+
 #EXTINF:0 tvg-logo="https://www.trdiziizle.tv/wp-content/uploads/2026/09/baskalarinhayatiafis.jpg" group-title="TV DİZİLERİ",Başkalarının Hayatı 3.Bölüm
 https://video.twimg.com/amplify_video/2109025195344244736/pl/bSjogWTOV-ACBl0D.m3u8?tag=29
 
@@ -144,6 +147,9 @@ https://video.twimg.com/amplify_video/2130397379232722944/pl/z9ItqASsToofrnCh.m3
 
 #EXTINF:0 tvg-logo="https://www.trdiziizle.tv/wp-content/uploads/2026/09/anneyarisiafis.jpg" group-title="TV DİZİLERİ",Anne Yarısı 13.Bölüm
 https://video.twimg.com/amplify_video/2135476477642551296/pl/nwJg4THIwp8q-rMN.m3u8?tag=29
+
+#EXTINF:0 tvg-logo="https://www.trdiziizle.tv/wp-content/uploads/2026/09/anneyarisiafis.jpg" group-title="TV DİZİLERİ",Anne Yarısı 14.Bölüm
+https://video.twimg.com/amplify_video/2138014500313812993/pl/5BU4UQuVmSkFv-Su.m3u8?tag=29
 
 # ■■■■■■■■■■■■■■■■■■■■■■■■ ➤ _MAÇ YAYINLARI_
 #EXTINF:0 tvg-logo="https://raw.githubusercontent.com/bayzero1905/msiptv/refs/heads/main/logolar/tabiispor.png" group-title="Mac",Tabii Spor
