@@ -1,5 +1,36 @@
 #EXTM3U
 
+# ■■■■■■■■■■■■■■■■■■■■■■■■ ➤ _Çırak_
+#EXTINF:0 tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/zg9OoErINLWyc1Bni7MEg2tzm8s.jpg" group-title="Çırak",1.Bölüm
+https://video-cf.twimg.com/amplify_video/2136707628969390081/pl/7ekwpC-PGAnD-xEo.m3u8?tag=29
+
+#EXTINF:0 tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/zg9OoErINLWyc1Bni7MEg2tzm8s.jpg" group-title="Çırak",2.Bölüm
+https://video-cf.twimg.com/amplify_video/2136707745256472576/pl/BRgRpmKzAYsG8-Sf.m3u8?tag=29
+
+#EXTINF:0 tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/zg9OoErINLWyc1Bni7MEg2tzm8s.jpg" group-title="Çırak",3.Bölüm
+https://video-cf.twimg.com/amplify_video/2136707772615917568/pl/GVJmKjE96DPWe6xH.m3u8?tag=29&tp=1
+
+#EXTINF:0 tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/zg9OoErINLWyc1Bni7MEg2tzm8s.jpg" group-title="Çırak",4.Bölüm
+https://video-cf.twimg.com/amplify_video/2136707814483546112/pl/csq_HnbtrRza6uNo.m3u8?tag=29
+
+#EXTINF:0 tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/zg9OoErINLWyc1Bni7MEg2tzm8s.jpg" group-title="Çırak",5.Bölüm
+https://video-cf.twimg.com/amplify_video/2136707846678937600/pl/EIRm0AXE_E3XTtZ6.m3u8?tag=29
+
+#EXTINF:0 tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/zg9OoErINLWyc1Bni7MEg2tzm8s.jpg" group-title="Çırak",6.Bölüm
+https://video-cf.twimg.com/amplify_video/2136716969688633344/pl/MjM2YY-PcaR7ekEh.m3u8?tag=29
+
+#EXTINF:0 tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/zg9OoErINLWyc1Bni7MEg2tzm8s.jpg" group-title="Çırak",7.Bölüm
+https://video-cf.twimg.com/amplify_video/2136716983953395712/pl/rqsWQ3rQDBOt2-d0.m3u8?tag=29
+
+#EXTINF:0 tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/zg9OoErINLWyc1Bni7MEg2tzm8s.jpg" group-title="Çırak",8.Bölüm
+https://video-cf.twimg.com/amplify_video/2136717001133289472/pl/OGMjL7fvzo8ju58T.m3u8?tag=29
+
+#EXTINF:0 tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/zg9OoErINLWyc1Bni7MEg2tzm8s.jpg" group-title="Çırak",9.Bölüm
+https://video-cf.twimg.com/amplify_video/2136717013959548928/pl/Xmu_SQv6cTWeSInT.m3u8?tag=29
+
+#EXTINF:0 tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/zg9OoErINLWyc1Bni7MEg2tzm8s.jpg" group-title="Çırak",10.Bölüm
+https://video-cf.twimg.com/amplify_video/2136717028853415936/pl/F5M0U_g8GbA7TjEE.m3u8?tag=29
+
 # ■■■■■■■■■■■■■■■■■■■■■■■■ ➤ _Eşref Tek_
 #EXTINF:0 tvg-logo="https://dizipalorjinal34.com/storage/posters/300x450/5db18469-8dcd-422d-8389-386000e5e2bc.webp" group-title="Eşref Tek",1.Bölüm
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5)
