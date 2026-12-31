@@ -1,15 +1,6 @@
 #EXTM3U
 
 # ■■■■■■■■■■■■■■■■■■■■■■■■ ➤ _Çırak_
-#EXTINF:0 tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/zg9OoErINLWyc1Bni7MEg2tzm8s.jpg" group-title="Çırak",1.Bölüm
-https://video-cf.twimg.com/amplify_video/2136707628969390081/pl/7ekwpC-PGAnD-xEo.m3u8?tag=29
-
-#EXTINF:0 tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/zg9OoErINLWyc1Bni7MEg2tzm8s.jpg" group-title="Çırak",2.Bölüm
-https://video-cf.twimg.com/amplify_video/2136707745256472576/pl/BRgRpmKzAYsG8-Sf.m3u8?tag=29
-
-#EXTINF:0 tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/zg9OoErINLWyc1Bni7MEg2tzm8s.jpg" group-title="Çırak",3.Bölüm
-https://video-cf.twimg.com/amplify_video/2136707772615917568/pl/GVJmKjE96DPWe6xH.m3u8?tag=29
-
 #EXTINF:0 tvg-logo="https://www.themoviedb.org/t/p/w600_and_h900_face/zg9OoErINLWyc1Bni7MEg2tzm8s.jpg" group-title="Çırak",4.Bölüm
 https://video-cf.twimg.com/amplify_video/2136707814483546112/pl/csq_HnbtrRza6uNo.m3u8?tag=29
 
